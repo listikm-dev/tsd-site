@@ -33,4 +33,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://listikm-dev.github.io/tsd-site/sitemap.xml
+Sitemap: https://tsdlogisticsllc.com/sitemap.xml
