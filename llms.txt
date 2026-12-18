@@ -23,6 +23,11 @@ Publisher: TSD LOGISTICS, LLC, 7345 W Sand Lake Rd, Ste 210 #9906, Orlando, FL 3
 
 - [Privacy policies for all apps](https://listikm-dev.github.io/tsd-site/privacy/index.html): one policy page per app.
 
+## Terms and support
+
+- [Terms of Use](https://listikm-dev.github.io/tsd-site/terms/index.html): licence, Pro purchases and subscriptions through Google Play, restoring a purchase, refunds, no professional advice.
+- [Help and support](https://listikm-dev.github.io/tsd-site/support/index.html): contact email and short answers for every app.
+
 ## Optional
 
 - [Company website](https://listikm-dev.github.io/tsd-site/): what TSD LOGISTICS, LLC does and company details.
