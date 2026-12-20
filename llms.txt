@@ -21,14 +21,14 @@ Publisher: TSD LOGISTICS, LLC, 7345 W Sand Lake Rd, Ste 210 #9906, Orlando, FL 3
 
 ## Privacy
 
-- [Privacy policies for all apps](https://tsdlogisticsllc.com/privacy/index.html): one policy page per app.
+- [Privacy policies for all apps](https://tsdlogisticsllc.com/privacy/): one policy page per app.
 
 ## Terms and support
 
-- [Terms of Use](https://tsdlogisticsllc.com/terms/index.html): licence, Pro purchases and subscriptions through Google Play, restoring a purchase, refunds, no professional advice.
-- [Help and support](https://tsdlogisticsllc.com/support/index.html): contact email and short answers for every app.
+- [Terms of Use](https://tsdlogisticsllc.com/terms/): licence, Pro purchases and subscriptions through Google Play, restoring a purchase, refunds, no professional advice.
+- [Help and support](https://tsdlogisticsllc.com/support/): contact email and short answers for every app.
 
 ## Optional
 
 - [Company website](https://tsdlogisticsllc.com/): what TSD LOGISTICS, LLC does and company details.
-- [App catalog](https://tsdlogisticsllc.com/apps/index.html): all apps on one page.
+- [App catalog](https://tsdlogisticsllc.com/apps/): all apps on one page.
