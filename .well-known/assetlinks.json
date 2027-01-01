@@ -1,0 +1,122 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cleanonce.app",
+      "sha256_cert_fingerprints": [
+        "03:E9:AE:54:C6:3F:07:2C:8D:87:D8:65:47:FE:F7:D8:D3:F9:67:A1:12:1C:6A:11:5B:01:B8:EE:92:8A:20:5F"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tsdlogistics.tipsplit",
+      "sha256_cert_fingerprints": [
+        "7B:EF:3A:ED:DC:57:69:1E:95:A6:0E:4A:A9:7D:28:80:09:C4:83:1E:73:92:66:36:36:7B:4F:D5:ED:44:22:CB"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tsdlogistics.nodupes",
+      "sha256_cert_fingerprints": [
+        "05:3C:4A:B7:22:EC:81:82:90:44:83:91:40:E4:56:0D:93:D0:65:56:BE:7E:8D:AC:BD:8A:51:B9:9A:20:B9:1A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tsdlogistics.recorder",
+      "sha256_cert_fingerprints": [
+        "68:EB:29:42:1F:3F:FE:29:EC:A0:A2:67:57:6F:A0:69:E5:F9:89:6B:9F:ED:A7:7E:95:D5:DE:FF:EE:9F:D6:F7"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cardstash.app",
+      "sha256_cert_fingerprints": [
+        "7F:5E:35:E4:2C:8F:0A:A8:73:9A:7E:40:34:EF:E3:D2:06:4F:A8:6E:16:0F:F5:66:33:AC:B3:E9:88:24:53:1B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.envelopeledger.app",
+      "sha256_cert_fingerprints": [
+        "7F:E4:1B:B1:87:B4:F8:31:DF:81:F2:38:58:C1:A3:18:69:77:8B:32:D5:20:BE:26:86:42:4C:CB:43:95:03:DF"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.staycalc.app",
+      "sha256_cert_fingerprints": [
+        "5B:65:ED:4C:9F:22:8B:00:53:62:85:61:E8:44:33:42:01:CA:8A:6E:AA:07:43:3C:3F:17:05:F9:E4:34:4E:0C"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tsdlogistics.payoffpath",
+      "sha256_cert_fingerprints": [
+        "5F:F3:34:2F:7C:57:15:C8:ED:B4:36:21:DA:7E:F9:AC:DE:CF:DC:D9:31:15:48:F1:67:A4:55:08:0F:BA:40:5A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.quarterdue.app",
+      "sha256_cert_fingerprints": [
+        "45:C8:C4:70:31:BE:82:A3:6E:3F:F2:BA:82:DB:78:4F:52:2B:B0:34:3E:42:5C:42:21:A2:AA:71:CE:9E:0E:0F"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.quietsalah.app",
+      "sha256_cert_fingerprints": [
+        "36:26:07:24:8A:1E:A9:87:83:3B:83:67:1F:79:D9:27:37:B6:7E:81:79:87:9A:0D:54:9E:71:9E:AE:2F:74:88"
+      ]
+    }
+  }
+]
