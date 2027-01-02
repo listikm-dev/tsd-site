@@ -34,6 +34,12 @@ Publisher: TSD LOGISTICS, LLC, 7345 W Sand Lake Rd, Ste 210 #9906, Orlando, FL 3
 - [January 15, 2027: the last 2026 estimated tax payment](https://tsdlogisticsllc.com/guides/estimated-tax-january-15-2027.html): The fourth estimated tax payment for tax year 2026 is due on January 15, 2027. You can skip it if you file your 2026 return by February 1, 2027 and pay the whole balance with it.
 - [Safe harbor for 1099 estimated tax: 90%, 100% and 110%](https://tsdlogisticsllc.com/guides/estimated-tax-safe-harbor-1099.html): To generally avoid an underpayment penalty for 2026, pay through withholding and estimates at least the smaller of 90% of your 2026 tax or 100% of your 2025 tax. The 100% becomes 110% at higher incomes.
 
+## Comparisons
+
+- [Stocard alternative for Android](https://tsdlogisticsllc.com/compare/stocard-alternative-android.html): CardStash, an offline loyalty card wallet without an account.
+- [Ramadan 2027 and offline prayer times without ads](https://tsdlogisticsllc.com/compare/ramadan-2027-prayer-times-app.html): Quiet Salah, with Uzbekistan and Kazakhstan methods. Ramadan dates are calculated and may shift by one day with moon sighting.
+- [Quarterly estimated tax calculator without bank login](https://tsdlogisticsllc.com/compare/quarterly-tax-calculator-no-bank-login.html): QuarterDue, based on the IRS Form 1040-ES worksheet. Independent app, estimates only, not tax advice.
+
 ## Privacy
 
 - [Privacy policies for all apps](https://tsdlogisticsllc.com/privacy/): one policy page per app.
